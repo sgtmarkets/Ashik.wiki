@@ -1,4 +1,4 @@
-![SGT Markets is a pure STP & ECN Broker](https://sgtmarkets.com/wp-content/uploads/2015/10/knowledge_base-300x300.jpg)
+![SGT Markets is a pure STP & ECN Broker](https://scontent-sin6-1.xx.fbcdn.net/v/t1.0-9/13912783_1829501130613477_104871017827350322_n.jpg?oh=6768b6be2462333039322ec16025e005&oe=599A4C60)
 
 Basic Terminology 
 Before trading currencies, an investor has to understand the basic terminology of the forex market, including how to interpret forex quotes and calculations.
